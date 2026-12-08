@@ -1,1 +1,2 @@
-# restic-backup
+# app-legal
+legalese
